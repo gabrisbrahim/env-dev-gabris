@@ -30,8 +30,8 @@ Fiche de mon poste de travail sous Ubuntu avec WSL et guide d'installation.
 | tree | 2.3.1 | `sudo apt install -y tree` |
 | htop | 3.4.1 | `sudo apt install -y htop` |
 | nano | 8.7.1 | `sudo apt install -y nano` |
-| Node.js | v22.22.1 | dépôt NodeSource, puis `sudo apt install -y nodejs` |
-| npm | 11.16.0 | installé avec Node.js |
+| Node.js | v26.13.1 | dépôt NodeSource, puis `sudo apt install -y nodejs` |
+| npm | 11.20.0 | installé avec Node.js |
 
 ## Installation
 
@@ -80,4 +80,3 @@ Ce dossier est suivi avec Git depuis le sous-module 2.
 3. **Consulter l'aide-mémoire :**
    Le fichier `docs/aide-memoire.md` répertorie toutes les commandes nécessaires pour Linux, Git et les branches.
 
-# env-dev-kone – Mon environnement de développement (B1 DEV, IFRAN)
